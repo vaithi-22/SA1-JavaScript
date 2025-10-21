@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0d024e;
+  margin: 0;
+}
+
+.tab-container {
+  width: 100%;
+  height: auto;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
+.tab-buttons {
+  display: flex;
+  border-bottom: 2px solid #ddd;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.tab-btn.active {
+  background: #007bff;
+  color: white;
+  border-radius: 15px;
+}
+
+.tab-content {
+  padding: 5px;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+#messages {
+  gap: 10px;
+}
+
+.card {
+  background: #dbc0f6;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  width: auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
+.card h4 {
+  margin: 0 0 5px;
+}
+
+.card p {
+  margin: 0;
+}
+
+#tab1 {
+  text-align: center;
+  background-color: #f2f1d4;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+#tab2 {
+  text-align: center;
+  background-color: #f6e0d6;
+  border-radius: 15px;
+  padding: 20px;
+}
+#tab3 {
+  margin: 10px;
+  background-color: #c2d0ed;
+  border-radius: 15px;
+  padding: 20px;
+}
+#tab4 {
+  margin: 10px;
+  background-color: #f3b9df;
+  border-radius: 15px;
+  padding: 20px;
+}
+#tab5 {
+  margin: 10px;
+  background-color: #caf4f5;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+.form-container {
+  width: 90%;
+  margin: 50px auto;
+  background-color: rgb(241, 237, 219);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  color: rgb(159, 46, 4);
+  text-align: center;
+}
+
+label {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+input {
+  margin-bottom: 10px;
+}
+card-1 {
+  border: 15px solid blue;
+  background-color: white;
+}
+
+.card-1 {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+  width: auto;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
+.card-1 h4 {
+  margin: 0 0 5px;
+}
+
+.card-1 p {
+  margin: 0;
+}
+
+.table-container {
+  width: 90%;
+  margin: 5px auto;
+  background-color: rgb(241, 237, 219);
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  color: rgb(159, 46, 4); 
+ 
+}
+th,
+td {
+  border: 1px solid #230f0f;
+  padding: 8px;
+  text-align: center;
+}
+
